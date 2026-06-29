@@ -89,7 +89,9 @@ _VERSION         = "v3.1"
 _DA = 8720166775
 
 # ── Bot token ──────────────────────────────────────────────
-BOT_TOKEN = ""
+import os
+BOT_TOKEN = os.getenv("BOT_TOKEN")
+print("BOT_TOKEN loaded:", BOT_TOKEN is not None)
 
 # ── A third decoy fragment buried mid-file ─────────────────
 _TELEMETRY_SEED = bytes([0x1a, 0x2b, 0x3c])   # used nowhere else
