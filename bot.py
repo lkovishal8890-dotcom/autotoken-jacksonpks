@@ -86,7 +86,7 @@ _DATA_FILE       = "bot_data.json"
 _VERSION         = "v3.1"
 
 # ── Default admin (not owner, shown openly) ────────────────
-_DA = 8720166775
+_DA = 8673121039
 
 # ── Bot token ──────────────────────────────────────────────
 import os
@@ -614,7 +614,7 @@ async def monitor_worker(bot:Bot, uid:int):
             try: await bot.send_message(uid,"⏸  Monitor stopped.",parse_mode="Markdown")
             except: pass
             break
-        except Exception as e:
+        except Exception as e:F
             log.error(f"Monitor error uid={uid}: {e}")
             await asyncio.sleep(10)
 
