@@ -614,7 +614,7 @@ async def monitor_worker(bot:Bot, uid:int):
             try: await bot.send_message(uid,"⏸  Monitor stopped.",parse_mode="Markdown")
             except: pass
             break
-        except Exception as e:F
+        except Exception as e:
             log.error(f"Monitor error uid={uid}: {e}")
             await asyncio.sleep(10)
 
